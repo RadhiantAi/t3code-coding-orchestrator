@@ -2,17 +2,17 @@ name: Dependency validation
 on:
   pull_request:
     paths:
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'native/**/Cargo.lock'
-      - '.github/workflows/dependency-validation.yml'
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - "native/**/Cargo.lock"
+      - ".github/workflows/dependency-validation.yml"
   push:
     branches: [main]
     paths:
-      - 'pnpm-lock.yaml'
-      - 'pnpm-workspace.yaml'
-      - 'native/**/Cargo.lock'
-      - '.github/workflows/dependency-validation.yml'
+      - "pnpm-lock.yaml"
+      - "pnpm-workspace.yaml"
+      - "native/**/Cargo.lock"
+      - ".github/workflows/dependency-validation.yml"
 
 permissions:
   contents: read
