@@ -99,6 +99,13 @@ catalog:
   unified: 11.0.5
 
 overrides:
+  "@vercel/config>zod": "4.6.7"
+  "path-to-regexp@6.1.0": "6.3.0"
+  "xml2js@0.4.23": "0.6.2"
+  "katex@0.16.47": "0.18.10"
+  "minimatch@>=7 <11.0.1": "11.0.2"
+  "fast-xml-parser@5.7.3": "5.12.1"
+  "astro@7.3.5": "7.4.13"
   # Pin every patched package, including transitive dependencies, so lockfile-free
   # release installs cannot drift past the patch. Update these with patchedDependencies.
   react-native-image-viewing: 0.2.2
